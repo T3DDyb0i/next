@@ -202,7 +202,7 @@ export default function AddPortfolioPage() {
             className="border p-2 rounded w-full focus:outline-green-600"
           />
           <label className="block text-green-700 font-semibold mt-3 mb-1">
-            อัปโหลดรูปกิจกรรม/รางวัล/ผลงาน (เลือกได้หลายรูป)
+            อัปโหลดรูปกิจกรรม/รางวัล/ผลงาน (สามารถเลือกได้หลายรูป)
           </label>
           <input
             type="file"
@@ -227,7 +227,7 @@ export default function AddPortfolioPage() {
           type="submit"
           className="bg-green-600 hover:bg-green-700 text-white font-bold p-3 rounded-xl transition text-lg shadow"
         >
-          ส่ง Portfolio
+          บันทึกข้อมูล
         </button>
       </form>
     </div>
